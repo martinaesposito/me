@@ -559,7 +559,7 @@
       },
       {
         "type": "image",
-        "src": "2.avif",
+        "src": "2.gif",
         "layout": "contain"
       },
       {
@@ -626,14 +626,10 @@
     "Context": "<a href='https://festivaldellameraviglia.org/edizione-2026' target='_blank'>Festival della Meraviglia 2026</a>Laveno-Mombello (VA)",
     "PhotoCredits": "Lorenzo Maffei",
     "Media": [
-      {
-        "type": "video",
-        "src": "0.mp4",
-        "layout": "contain",
-        "height": 50,
-        "autoplay": true,
-        "muted": true,
-        "controls": false
+     {
+        "type": "image",
+        "src": "cover.png",
+        "layout": "full"
       },
       {
         "type": "image",
@@ -666,14 +662,23 @@
            "height": 30,
         "interval": 1000
       },
-      {
-        "type": "video",
-        "src": "3.mp4",
-        "layout": "contain",
-           "height": 30,
+        {
+        "type": "image-group",
+        "images": [
+          "6a.mp4",
+          "6b.mp4"
+        ],
+        "layout": "side-by-side",
+        "height": 50,
         "autoplay": true,
         "muted": true,
         "controls": false
+      },
+
+      {
+        "type": "image",
+        "src": "8.jpg",
+        "layout": "contain"
       },
       {
         "type": "image-group",
@@ -683,11 +688,6 @@
         ],
         "layout": "side-by-side",
         "height": 50
-      },
-      {
-        "type": "image",
-        "src": "8.jpg",
-        "layout": "contain"
       },
       {
         "type": "image",
