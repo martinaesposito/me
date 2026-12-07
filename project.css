@@ -192,6 +192,14 @@
   .h-30 {
     height: 30vh !important;
   }
+  #photo-credits {
+    position: static;    /* non più fisso: sta sotto l'ultima immagine */
+    z-index: auto;       /* non copre "and these are my works" */
+    text-align: left;
+    padding: 2.75vw;
+    padding-bottom: 15vw;
+    color: #8e8e8e;
+  }
 }
 
 

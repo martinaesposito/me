@@ -537,10 +537,10 @@
     "Anno": "2025–2026",
     "Nome": "About:",
     "Descrizione": "About: is the online and print architecture magazine directed by Alessandro Valenti and published by Hearst, for which Dotdotdot acts as Data Curator. In its pages, data is used not only to support the articles but also to offer alternative readings of the projects they present.<br><br>Architecture is never an isolated phenomenon: it is part of a much wider world, made of ecosystems, animal and plant species and the people who live in it. The data visualizations, one or two pages for each project, place the buildings featured in the magazine within this broader context, looking at data that architecture rarely considers but should. Beyond traditional economic or functional parameters, they introduce new metrics focused on the well-being of the environment, other species and human beings.<br><br>For the first three issues, <i>Collective</i>, <i>Sportscapes</i> and <i>Reuse</i>, I defined the data to visualize for each project and contributed to the design of the visual models, looking for the clearest and most effective way to represent each dataset in relation to the message of the article.<br><br>Discover the magazine on its <a href='https://aboutplatform.com/it/' target='_blank'>website</a>.",
-   "Type": "Data visualization",
+    "Type": "Data visualization",
     "Role": "Data visualization, Curation",
     "Team": "Laura Dellamotta <br>Giovanna Gardi <br>Alessandro Masserdotti <br>Fabrizio Pignoloni <br>Mirko Balducci <br>Federica Mandelli <br>Simone Restifo Pilato <br>Davide Bruno <br>Pietro Forino <br>Eleonora Pizzini <br> Ángeles Briones",
-"Context": "<a href='https://www.dotdotdot.it' target='_blank'>Dotdotdot</a>",
+    "Context": "<a href='https://www.dotdotdot.it' target='_blank'>Dotdotdot</a>",
     "PhotoCredits": "Dotdotdot; About:",
     "Media": [
       {
@@ -568,10 +568,38 @@
         "layout": "full"
       },
       {
+        "type": "image",
+        "src": "5.png",
+        "layout": "contain"
+      },
+      {
+        "type": "slideshow",
+        "images": [
+          [
+            "6a.jpg",
+            "6c.jpg",
+            "6e.jpg"
+          ],
+          [
+            "6b.jpg",
+            "6d.jpg",
+            "6f.jpg"
+          ]
+        ],
+        "layout": "side-by-side",
+        "height": 50,
+        "interval": 500
+      },
+      {
+        "type": "image",
+        "src": "8.png",
+        "layout": "contain"
+      },
+      {
         "type": "image-group",
         "images": [
-          "5a.png",
-          "5b.mp4"
+          "9a.mp4",
+          "9b.mp4"
         ],
         "layout": "side-by-side",
         "height": 50,
@@ -580,49 +608,8 @@
         "controls": false
       },
       {
-        "type": "image-group",
-        "images": [
-          "8a.jpg",
-          "8b.jpg"
-        ],
-        "layout": "side-by-side",
-        "height": 50
-      },
-      {
         "type": "image",
-        "src": "10.jpg",
-        "layout": "contain"
-      },
-      {
-        "type": "image-group",
-        "images": [
-          "6a.mp4",
-          "6b.png"
-        ],
-        "layout": "side-by-side",
-        "height": 50,
-        "autoplay": true,
-        "muted": true,
-        "controls": false
-      },
-      {
-        "type": "image-group",
-        "images": [
-          "9a.jpg",
-          "9b.jpg"
-        ],
-        "layout": "side-by-side",
-        "height": 50
-      },
-
-      {
-        "type": "image",
-        "src": "12.jpg",
-        "layout": "contain"
-      },
-      {
-        "type": "image",
-        "src": "7.jpg",
+        "src": "11.jpg",
         "layout": "contain"
       }
     ]
@@ -637,24 +624,22 @@
     "Role": "Curation, Art direction, Creative coding",
     "Team": "Andrea Borsato <br>Francesco E. Guida <br>Anita Ruggiu <br>Alessandro Puccia",
     "Context": "<a href='https://festivaldellameraviglia.org/edizione-2026' target='_blank'>Festival della Meraviglia 2026</a> <br>Laveno-Mombello (VA)",
-        "PhotoCredits": "Lorenzo Maffei",
+    "PhotoCredits": "Lorenzo Maffei",
     "Media": [
       {
         "type": "video",
         "src": "0.mp4",
         "layout": "contain",
-        "height": 100,
+        "height": 50,
         "autoplay": true,
         "muted": true,
         "controls": false
       },
-
       {
         "type": "image",
         "src": "2.jpg",
         "layout": "full"
       },
-
       {
         "type": "image",
         "src": "1.jpg",
@@ -670,14 +655,22 @@
         "height": 50
       },
       {
-        "type": "image",
-        "src": "5.png",
-        "layout": "contain"
+        "type": "slideshow",
+        "images": [
+            "5a.png",
+            "5b.png",
+            "5c.png"
+        ],
+       "layout": "contain",
+
+           "height": 30,
+        "interval": 1000
       },
       {
         "type": "video",
         "src": "3.mp4",
         "layout": "contain",
+           "height": 30,
         "autoplay": true,
         "muted": true,
         "controls": false
