@@ -98,8 +98,8 @@ function addClickToPlay(video, container) {
   video.style.cursor = "pointer";
   video.classList.add("controls");
 
-  // // mostra il fotogramma al secondo 1 invece del nero
-  // video.addEventListener("loadedmetadata", () => (video.currentTime = 1), { once: true });
+  // mostra il fotogramma al secondo 1 invece del nero
+  video.addEventListener("loadedmetadata", () => (video.currentTime = 1), { once: true });
 
   let isPlaying = false;
   video.addEventListener("click", () => {
