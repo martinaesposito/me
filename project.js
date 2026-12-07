@@ -82,7 +82,18 @@ async function loadProjectDetails() {
 
   // GALLERY
   loadGalleryFromMedia(currentProject);
+
+
+  // PHOTO CREDITS: in basso a sinistra, sopra l'ultima immagine
+  if (currentProject.PhotoCredits) {
+    const credits = document.createElement("p");
+    credits.id = "photo-credits";
+    credits.classList.add("nav"); // stesso stile di full/grid in home
+    credits.innerHTML = "Photo courtesy of " + currentProject.PhotoCredits;
+    gallery.appendChild(credits);
+  }
 }
+
 // "Click to play" per i video senza autoplay
 function addClickToPlay(video, container) {
   const pIns_shadow = document.createElement("p");
@@ -124,6 +135,38 @@ function createGalleryItem(media, folderName) {
 
   //LAYOUT
   if (media.layout) container.classList.add(media.layout);
+
+
+    // SLIDESHOW
+  if (media.type === "slideshow") {
+    const lists = Array.isArray(media.images[0]) ? media.images : [media.images];
+    if (lists.length > 1) container.classList.add("side-by-side"); // se ci sono due array fai due cosi che scorrono l'uno accanto all'altro
+
+    const slots = lists.map((files) => {
+      const frames = files.map((file) => {
+        const img = createMedia(folderName, file);
+        img.loading = "eager"; // carica subito tutte le immagini, così il cambio è immediato
+        if (media.height) img.classList.add(`h-${media.height}`);
+        container.appendChild(img);
+        return img;
+      });
+      return { frames, current: 0 };
+    });
+
+    const show = (slot) =>
+      slot.frames.forEach((img, i) => (img.style.display = i === slot.current ? "" : "none"));
+    slots.forEach(show);
+
+    let turn = 0; // quale riquadro cambia adesso
+    setInterval(() => {
+      const slot = slots[turn];
+      slot.current = (slot.current + 1) % slot.frames.length;
+      show(slot);
+      turn = (turn + 1) % slots.length;
+    }, media.interval || 1000);
+
+    return container;
+  }
 
   // IMAGE GROUP = più file affiancati, IMAGE / VIDEO = un file solo
   const isGroup = Array.isArray(media.images);

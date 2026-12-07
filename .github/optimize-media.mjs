@@ -176,12 +176,16 @@ for (const file of files) {
     if (IMAGE_IN.includes(ext)) await optimizeImage(file);
     else if (VIDEO_IN.includes(ext)) await optimizeVideo(file, manifest);
   } catch (e) {
-    console.error(`  ✗ errore su ${rel(file)}:\n${e.message}`);
-    process.exitCode = 1;
+    // un file problematico non blocca gli altri: lo segnala e va avanti
+    console.log(`  ✗ errore su ${rel(file)}:\n${e.message}`);
+    console.log(`::warning file=${rel(file)}::Non ottimizzato, è rimasto l'originale`);
   }
 }
 
 // pulisce il manifest dai file che non esistono più
+for (const file of await listProjectFiles()) {
+  if (file.includes(".tmp.")) await unlink(file);
+}
 for (const key of Object.keys(manifest)) {
   if (!existsSync(path.join(ROOT, key))) delete manifest[key];
 }
