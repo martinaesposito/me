@@ -1,4 +1,19 @@
-[
+[{
+    "Sezione": "Experience",
+    "Nome": "SuperModerno",
+    "Link": "",
+    "Ruolo": "Content Strategist",
+    "Luogo": "",
+    "Year": "2026–current"
+  },
+  {
+    "Sezione": "Experience",
+    "Nome": "<i>Stories Make Worlds</i>, Festival della Meraviglia 2026",
+    "Link": "",
+    "Ruolo": "Creative Director",
+    "Luogo": "",
+    "Year": "2026"
+  },
   {
     "Sezione": "Experience",
     "Nome": "Dotdotdot",
@@ -10,18 +25,10 @@
   {
     "Sezione": "Experience",
     "Nome": "<i>Interdependence: exploring opposites</i>, PoliMi x MDW2025",
-    "Link": "https://www.interdependence.polimi.it/",
+    "Link": "",
     "Ruolo": "Creative Director",
     "Luogo": "",
     "Year": "2025"
-  },
-  {
-    "Sezione": "Experience",
-    "Nome": "<i>Gianfranco ferré dentro l’obbiettivo</i>, Forte di Bard",
-    "Link": "",
-    "Ruolo": "Art Director",
-    "Luogo": "",
-    "Year": "2024–2025"
   },
   {
     "Sezione": "Experience",
@@ -55,15 +62,6 @@
     "Luogo": "",
     "Year": "2022"
   },
-  {
-    "Sezione": "Experience",
-    "Nome": "Marta's Nature Bar",
-    "Link": "",
-    "Ruolo": "Social Media Manager",
-    "Luogo": "",
-    "Year": "2022"
-  },
-
   {
     "Sezione": "Teaching activities",
     "Nome": "Data beyond viz",
@@ -145,10 +143,17 @@
     "Luogo": "SPRINT",
     "Year": "2023"
   },
-
+{
+    "Sezione": "Academic publications",
+    "Nome": "Guida, F. E., Esposito, M. & Tranti, C. (2026). <i>Design is narration: designing narrative systems as a critical tool in an educational context.</i> Paper presented at DxS Conference Rome, Italy, 15 – 16 October 2026.",
+    "Link": "",
+    "Ruolo": "",
+    "Luogo": "",
+    "Year": "2026"
+  },
   {
     "Sezione": "Academic publications",
-    "Nome": "Guida, F. E., Esposito, M., Isidori, E. & Tranti, C. (2025). <i>Conspiracy Fiction as a Tool for Critical Thinking: Designing Narratives to Reflect on the Contemporary Information System.</i> Paper presented at Cumulus Nantes, France, 3 – 7 June 2025.",
+    "Nome": "Guida, F. E., Esposito, M., Isidori, E. & Tranti, C. (2025). <a href='https://www.researchgate.net/publication/410625861_CONSPIRACY_FICTION_AS_A_TOOL_FOR_CRITICAL_THINKING_DESIGNING_EMBODIED_NARRATIVES_BASED_ON_CONSPIRACY_THEORIES_TO_REFLECT_ON_CONTEMPORARY_ISSUES_AND_COMMUNICATION_DESIGN' style='font-style italic'> Conspiracy Fiction as a Tool for Critical Thinking: Designing Narratives to Reflect on the Contemporary Information System.</a> </br> Paper presented at Cumulus Nantes, France, 3 – 7 June 2025.",
     "Link": "",
     "Ruolo": "",
     "Luogo": "",

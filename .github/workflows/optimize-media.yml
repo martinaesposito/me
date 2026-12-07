@@ -1,0 +1,51 @@
+# Ogni volta che fai push di nuovi file in assets/, GitHub:
+#  1. installa gli strumenti per comprimere (sharp per le immagini, ffmpeg per i video)
+#  2. lancia .github/optimize-media.mjs
+#  3. fa un commit "Optimize media" con i file ottimizzati
+# Dopo il push ricordati di fare "git pull".
+
+name: Optimize media
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "assets/**"
+  workflow_dispatch: # per lanciarlo a mano da GitHub → Actions
+
+permissions:
+  contents: write
+
+concurrency:
+  group: optimize-media
+  cancel-in-progress: false
+
+jobs:
+  optimize:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Installa sharp e ffmpeg (solo sul server di GitHub, non nel repo)
+        run: |
+          npm install --no-save --no-package-lock sharp@0.33.5
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+
+      - name: Ottimizza
+        run: node .github/optimize-media.mjs
+
+      - name: Commit dei file ottimizzati
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
+          git add -A assets
+          if git diff --cached --quiet; then
+            echo "Niente da ottimizzare."
+          else
+            git commit -m "Optimize media"
+            git push
+          fi

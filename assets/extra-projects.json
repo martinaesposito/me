@@ -1,4 +1,5 @@
-{
+[
+  {
   "Folder": "design-your-way",
   "Cover": "contain",
   "Anno": "2021",
@@ -69,4 +70,313 @@
       "height": 50
     }
   ]
-}
+},
+{
+    "Folder": "n01",
+    "Cover": "large",
+    "Anno": "2023",
+    "Nome": "N01",
+    "Descrizione": "A web experience to find your soulmate using only 1-bit messages.<br><br>The aim is to show the language behind online communication, making fun of the numerous apps that nowadays claim to find us our true love. These technologies use human language to obtain a digital connection, while N01 does the opposite: the website makes us look for each other communicating digitally but physically connecting.<br>At the heart of the experience is the search for the match assigned by the platform. To find their soulmate, users have to figure out which device is playing a sound each time they tap their screen. When the two persons finally meet they have to scan each other's devices to generate an artwork composed of the bits of communication sent during the whole experience. This piece can then be saved as a personal memory of their match or viewed alongside all the other experiences collected in the gallery.<br><br><a href='https://n01.onrender.com/'>Find your soulmate</a> or browse the <a href='https://github.com/drawwithcode/2022-group-project-group05?tab=readme-ov-file'>Github repository</a> to learn more about the code behind the experience.",
+    "Fields": "Creative coding",
+    "Team": "Elisa De Benedettis <br>Davide Agostinelli <br>Giulia Gnessi",
+    "Context": "Creative Coding, Bachelor in Communication Design, Politecnico di Milano",
+    "Media": [
+      {
+        "type": "image",
+        "src": "0.webp",
+        "layout": "full"
+      },
+      {
+        "type": "image-group",
+        "images": ["1a.mp4", "1b.webp"],
+        "layout": "side-by-side",
+        "height": 50,
+        "autoplay": true,
+        "muted": true,
+        "controls": false
+      },
+      {
+        "type": "image",
+        "src": "2.webp",
+        "layout": "full"
+      },
+      {
+        "type": "image",
+        "src": "3.webp",
+        "layout": "full"
+      },
+      {
+        "type": "image-group",
+        "images": ["4a.webp", "4b.mp4"],
+        "layout": "side-by-side",
+        "height": 50,
+        "autoplay": true,
+        "muted": true,
+        "controls": false
+      }
+    ]
+  },
+  {
+    "Folder": "calendario",
+    "Cover": "large",
+    "Anno": "2022",
+    "Nome": "Calendario 2022",
+    "Descrizione": "A series of twelve digital illustrations representing a table at breakfast time, created for the 2022 calendar.<br><br>Each month is depicted as a still life of a breakfast setting, capturing the essence of that particular time of year by combining seasonal foods with varying lights and color shades. While the act of having breakfast may not inherently possess artistic qualities, it can become a moment of care and beauty to start the day in a different mood. By pairing dissonant colors with intimate yet natural compositions, I aimed to create atmospheres charged with a subtle, almost surreal tension, inviting viewers to rediscover the simple beauty of the everyday.</br></br>For this project, I was <a href='https://brillomagazine.it/la-bellezza-del-quotidiano-nelle-illustrazioni-di-martina-esposito/?lang=it'>interviewed</a> by an Italian magazine of illustration called Brillo.",
+    "Fields": "Illustration",
+    "Team": "",
+    "Context": "Personal project",
+    "Media": [
+      {
+        "type": "image",
+        "src": "0.webp",
+        "layout": "full"
+      },
+      {
+        "type": "image",
+        "src": "1.webp",
+        "layout": "contain",
+        "height": 50
+      },
+      {
+        "type": "image",
+        "src": "2.webp",
+        "layout": "contain",
+        "height": 50
+      },
+      {
+        "type": "image",
+        "src": "3.webp",
+        "layout": "contain",
+        "height": 50
+      },
+      {
+        "type": "image",
+        "src": "4.webp",
+        "layout": "contain",
+        "height": 50
+      },
+      {
+        "type": "image",
+        "src": "5.webp",
+        "layout": "contain",
+        "height": 50
+      },
+      {
+        "type": "image",
+        "src": "6.webp",
+        "layout": "contain",
+        "height": 50
+      },
+
+      {
+        "type": "image",
+        "src": "7.webp",
+        "layout": "contain",
+        "height": 50
+      }
+    ]
+  },
+
+  {
+    "Folder": "valli-unite",
+    "Cover": "full",
+    "Anno": "2022",
+    "Nome": "Valli Unite",
+    "Descrizione": "A branding project developed for an agricultural cooperative in Piemonte.<br><br>The enterprise has existed for more than forty years and it’s very proud of its traditional and natural methods of production. The visual identity was developed from a brand strategy expressed by three values: “terra terra”, “spalla spalla” and “pelle dura”. The main elements are linocut illustrations and ripped analogical pictures. Both these techniques have indeed the roughness and the simplicity characteristic of the cooperative's spirit. The texture typical of linocut prints is also applied to the logo and the typographic elements of the identity, for which a custom typeface was designed. Packagings and etiquettes, categorized by method of production, were made using the series of natural papers Crush Favini, produced by recycling agricultural waste. ",
+    "Fields": "Branding",
+    "Team": "Chiara Mazzeo <br>Cecilia Pizzagalli <br>Andrea Borsato <br>Anita Ruggiu",
+    "Context": "Design Studio, Bachelor in Communication Design, Politecnico di Milano",
+    "Video": "https://youtu.be/-qArg6bRqs0",
+    "Media": [
+      {
+        "type": "image",
+        "src": "0.webp",
+        "layout": "full"
+      },
+      {
+        "type": "image",
+        "src": "1.webp",
+        "layout": "full"
+      },
+      {
+        "type": "video",
+        "src": "2.mp4",
+        "layout": "full",
+        "autoplay": false,
+        "muted": false,
+        "controls": false
+      },
+      {
+        "type": "image",
+        "src": "3.webp",
+        "layout": "full"
+      },
+      {
+        "type": "image",
+        "src": "4.webp",
+        "layout": "contain",
+        "height": 50
+      },
+      {
+        "type": "image",
+        "src": "5.webp",
+        "layout": "full"
+      },
+      {
+        "type": "image-group",
+        "images": ["6a.webp", "6b.webp"],
+        "layout": "side-by-side",
+        "height": 50
+      }
+    ]
+  },
+  {
+    "Folder": "craftwork",
+    "Cover": "contain",
+    "Anno": "2024",
+    "Nome": "Craftwork",
+    "Descrizione": "Web design and visual effect for the website of a research project by the Department of Social and Political Sciences of the University of Milan.</br>The project is a multi-methodological investigation into the relationship between identity and “new forms of work” in the digital era, exploring how technological transformation is reshaping professional life across various sectors and geographic contexts within the EU. Visit the <a href='https://craftwork.unimi.it/'>website</a> to learn more about the research.</br></br>In addition to designing and developing the website, I created a custom image-processing tool that simulates a Risograph printing effect, bringing a distinctive editorial quality to the project’s visual identity. The <a href='https://github.com/martinaesposito/TOOL-RISO'>tool</a> was developed using the P5.riso library and is freely accessible for everyone to use.",
+    "Fields": "Creative coding",
+    "Team": "Andrea Benedetti",
+    "Context": "Density Design Lab",
+    "Media": [
+      {
+        "type": "image-group",
+        "images": ["0a.webp", "0b.mp4"],
+        "layout": "side-by-side",
+        "height": 50,
+        "autoplay": true,
+        "muted": true,
+        "controls": false
+      },
+      {
+        "type": "image",
+        "src": "1.webp",
+        "layout": "full"
+      },
+      {
+        "type": "image",
+        "src": "2.webp",
+        "layout": "contain",
+        "height": 50
+      },
+      {
+        "type": "image",
+        "src": "3.webp",
+        "layout": "full"
+      }
+    ]
+  },
+  {
+    "Folder": "drawing-arena",
+    "Cover": "contain",
+    "Anno": "2023",
+    "Nome": "Drawing arena",
+    "Descrizione": "A drawing platform designed for kids to make them interact with digital devices in unusual ways.<br><br>By rotating the phone the player draws a line that changes tint each time it hits one of the colored dots spread all over the arena.</br>The platform was developed both for desktop and mobile using P5js, a javascript and processing library designed to make generative art and creative coding sketches.</br></br><a href='https://martinaesposito.github.io/DRAWING-ARENA/'>Play the game</a> or visit the <a href='https://github.com/martinaesposito/DRAWING-ARENA'>github repository</a> for the source code.",
+    "Fields": "Creative coding",
+    "Team": "",
+    "Context": "Creative Coding, Bachelor in Communication Design, Politecnico di Milano",
+    "Media": [
+      {
+        "type": "image",
+        "src": "0.webp",
+        "layout": "full"
+      },
+      {
+        "type": "video",
+        "src": "1.mp4",
+        "layout": "full",
+        "autoplay": true,
+        "muted": true,
+        "controls": false
+      },
+      {
+        "type": "image",
+        "src": "2.webp",
+        "layout": "full"
+      }
+    ]
+  },
+   {
+    "Folder": "waggle",
+    "Cover": "full",
+    "Anno": "2024",
+    "Nome": "Waggle",
+    "Descrizione": "An app to ‘collect’ the dogs that you meet during your daily walk in the Dog Area in Parco Sempione, encouraging socialisation and education between dog-owners.<br><br>The app allows you to create a card of your four-legged friend and share it with others.</br>‘Waggle’ is not only the name of the app, but also the core interaction: users are invited to wave their phones toward each other—just like dogs wag their tails when they’re happy to meet. The app thus connects human and dog behavior through a playful gesture that encourages connection and community. It links humans to dogs interaction as people are invited to wave their phone to the other person as if they were shaking their tail happy to meet them.</br>The entire visual identity is based on a consistent pixel grid, used throughout the interface, including a pixelated reinterpretation of Parco Sempione’s Dog Area, grounding the experience in its real-world, local context.</br></br>Visit the <a href='https://github.com/martinaesposito/03-WAGGLE'>github repository</a> for the source code or test the experience on the <a href='https://waggle.onrender.com'>demo website</a>!",
+   "Type": "Web app",
+"Role": "Creative coding",
+    "Team": "Andrea Brolatti<br>Marco Convento<br>Anita Ruggiu",
+    "Context": "Interaction Studio C2, Master in Communication Design, Politecnico di Milano",
+    "Media": [
+      {
+        "type": "image",
+        "src": "0.webp",
+        "layout": "full"
+      },
+
+      {
+        "type": "image-group",
+        "images": ["1a.webp", "1b.webp"],
+        "layout": "side-by-side-contain",
+        "height": 100
+      },
+      {
+        "type": "image",
+        "src": "2.webp",
+        "layout": "full",
+        "height": 100
+      },
+      {
+        "type": "image",
+        "src": "3.webp",
+        "layout": "contain"
+      },
+      {
+        "type": "image-group",
+        "images": ["4a.webp", "4b.webp"],
+        "layout": "side-by-side",
+        "height": 50
+      },
+      {
+        "type": "video",
+        "src": "5.mp4",
+        "layout": "contain",
+        "height": 50,
+        "autoplay": true,
+        "muted": true,
+        "controls": false
+      },
+      {
+        "type": "image-group",
+        "images": ["6a.mp4", "6b.mp4"],
+        "layout": "side-by-side-contain",
+        "height": 50,
+        "autoplay": true,
+        "muted": true,
+        "controls": false
+      },
+      {
+        "type": "video",
+        "src": "7.mp4",
+        "layout": "contain",
+        "height": 50,
+        "autoplay": true,
+        "muted": true,
+        "controls": false
+      },
+      {
+        "type": "image-group",
+        "images": ["8a.mp4", "8b.mp4"],
+        "layout": "side-by-side",
+        "autoplay": true,
+        "muted": true,
+        "controls": false
+      },
+      {
+        "type": "image",
+        "src": "9.webp",
+        "layout": "contain"
+      }
+    ]
+  }
+]

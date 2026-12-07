@@ -4,18 +4,19 @@ const projInfo = document.getElementById("info");
 const projDescription = document.getElementById("descrizione");
 const projTeam = document.getElementById("team");
 const projContext = document.getElementById("context");
+const projRole = document.getElementById("role");
 const gallery = document.getElementById("gallery");
 
-//fetch data JSON
-async function fetchData(url) {
-  try {
-    const response = await fetch(url);
-    return await response.json();
-  } catch (error) {
-    console.error("Error fetching data:", error);
-    return [];
-  }
-}
+// //fetch data JSON
+// async function fetchData(url) {
+//   try {
+//     const response = await fetch(url);
+//     return await response.json();
+//   } catch (error) {
+//     console.error("Error fetching data:", error);
+//     return [];
+//   }
+// }
 
 //URL
 function getProjectFolderFromURL() {
@@ -43,15 +44,9 @@ async function loadProjectDetails() {
   projTitle.innerHTML = currentProject.Nome;
 
   //INFO
-  if (currentProject.Anno && currentProject.Fields) {
-    projInfo.innerHTML = currentProject.Anno + " * " + currentProject.Fields;
-  } else if (currentProject.Anno) {
-    projInfo.innerHTML = currentProject.Anno;
-  } else if (currentProject.Fields) {
-    projInfo.innerHTML = currentProject.Fields;
-  } else {
-    projInfo.style.display = "none";
-  }
+  const info = [currentProject.Anno, currentProject.Type].filter(Boolean).join(" * ");
+  if (info) projInfo.innerHTML = info;
+  else projInfo.style.display = "none";
 
   //DESCRIPTION
   if (currentProject.Descrizione && currentProject.Descrizione.trim() !== "") {
@@ -59,6 +54,14 @@ async function loadProjectDetails() {
     linkColor();
   } else {
     projDescription.style.display = "none";
+  }
+
+  // ROLE
+  if (currentProject.Role && currentProject.Role.trim() !== "") {
+    projRole.innerHTML =
+      "<span class='label'>Role</span> " + currentProject.Role;
+  } else {
+    projRole.style.display = "none";
   }
 
   // TEAM
@@ -80,14 +83,39 @@ async function loadProjectDetails() {
   // GALLERY
   loadGalleryFromMedia(currentProject);
 }
+// "Click to play" per i video senza autoplay
+function addClickToPlay(video, container) {
+  const pIns_shadow = document.createElement("p");
+  const pIns = document.createElement("p");
+  // instructions
+  pIns_shadow.innerHTML = "[ Click to play the video ]";
+  pIns.innerHTML = "[ Click to play the video ]";
+  pIns_shadow.classList.add("pVideoInstructions", "shadow");
+  pIns.classList.add("pVideoInstructions");
+  container.appendChild(pIns_shadow);
+  container.appendChild(pIns);
 
-async function checkFileExists(url) {
-  try {
-    const response = await fetch(url, { method: "HEAD" });
-    return response.ok;
-  } catch (error) {
-    return false;
-  }
+  video.style.cursor = "pointer";
+  video.classList.add("controls");
+
+  // // mostra il fotogramma al secondo 1 invece del nero
+  // video.addEventListener("loadedmetadata", () => (video.currentTime = 1), { once: true });
+
+  let isPlaying = false;
+  video.addEventListener("click", () => {
+    if (isPlaying) {
+      video.pause();
+      isPlaying = false;
+    } else {
+      video.play().then(() => {
+        pIns.remove();
+        pIns_shadow.remove();
+        isPlaying = true;
+        video.controls = true;
+        video.muted = false; // riattiva l'audio
+      });
+    }
+  });
 }
 
 function createGalleryItem(media, folderName) {
@@ -95,114 +123,155 @@ function createGalleryItem(media, folderName) {
   container.classList.add("gallery-item");
 
   //LAYOUT
-  if (media.layout) {
-    container.classList.add(media.layout);
-  }
+  if (media.layout) container.classList.add(media.layout);
 
-  // IMAGE
-  if (media.type === "image") {
-    const img = document.createElement("img");
-    img.src = `./assets/${folderName}/${media.src}`;
-    if (media.layout === "contain") {
-      if (media.height) img.classList.add(`h-${media.height}`);
-    }
-    container.appendChild(img);
-  }
+  // IMAGE GROUP = più file affiancati, IMAGE / VIDEO = un file solo
+  const isGroup = Array.isArray(media.images);
+  if (isGroup) container.classList.add("side-by-side");
+  const files = isGroup ? media.images : [media.src];
 
-  // IMAGE GROUP
-  if (media.type === "image-group") {
-    container.classList.add("side-by-side");
+  files.forEach((file) => {
+    const el = createMedia(folderName, file, media);
 
-    media.images.forEach((fileName) => {
-      const isVideo = fileName.split(".").pop().toLowerCase() === "mp4";
-
-      if (isVideo) {
-        const video = document.createElement("video");
-        video.src = `./assets/${folderName}/${fileName}`;
-        video.muted = media.muted ?? true;
-        video.controls = media.controls ?? false;
-        video.autoplay = media.autoplay ?? false;
-        video.playsInline = true;
-        video.loop = video.autoplay && video.muted;
-        video.classList.add(`h-${media.height}`);
-
-        container.appendChild(video);
-      } else {
-        const img = document.createElement("img");
-        img.src = `./assets/${folderName}/${fileName}`;
-        img.classList.add(`h-${media.height}`);
-        container.appendChild(img);
-      }
-    });
-  }
-
-  // VIDEO
-  if (media.type === "video") {
-    const video = document.createElement("video");
-    video.src = `./assets/${folderName}/${media.src}`;
-    video.muted = media.muted ?? true;
-    video.controls = media.controls ?? false;
-    video.autoplay = media.autoplay ?? false;
-    video.playsInline = true;
-    video.style.cursor = "pointer";
-
-    // Se autoplay e muted sono true, abilita il loop
-    if (video.autoplay && video.muted) {
-      video.loop = true;
-      video.classList.add("autoplay");
-    }
-    // poster
-    if (media.poster) {
-      video.poster = `./assets/${folderName}/${media.poster}`;
+    // altezza (h-50, h-100…) nei gruppi e nei "contain"
+    if (media.height && (isGroup || media.layout === "contain")) {
+      el.classList.add(`h-${media.height}`);
     }
 
-    if (media.layout === "contain") {
-      if (media.height) video.classList.add(`h-${media.height}`);
+    // video singolo: in loop oppure "click to play"
+    if (el.tagName === "VIDEO" && !isGroup) {
+      if (el.loop) el.classList.add("autoplay");
+      else addClickToPlay(el, container);
     }
 
-    let isPlaying = false;
-    if (!video.autoplay) {
-      const pIns_shadow = document.createElement("p");
-      const pIns = document.createElement("p");
-      // instructions
-      pIns_shadow.innerHTML = "[ Click to play the video ]";
-      pIns.innerHTML = "[ Click to play the video ]";
-      pIns_shadow.classList.add("pVideoInstructions");
-      pIns_shadow.classList.add("shadow");
-      pIns.classList.add("pVideoInstructions");
-      container.appendChild(pIns_shadow);
-      container.appendChild(pIns);
-
-      video.addEventListener("loadeddata", () => {
-        video.currentTime = 1;
-        video.pause();
-        video.classList.add("controls");
-      });
-
-      video.addEventListener("click", () => {
-        if (isPlaying) {
-          video.pause();
-          isPlaying = false;
-        } else {
-          video.play().then(() => {
-            pIns.remove();
-            pIns_shadow.remove();
-            isPlaying = true;
-            video.controls = true;
-
-            // Riattiva audio solo se non è in autoplay
-            if (!video.autoplay) {
-              video.muted = false;
-            }
-          });
-        }
-      });
-    }
-    container.appendChild(video);
-  }
+    container.appendChild(el);
+  });
 
   return container;
 }
+
+// async function checkFileExists(url) {
+//   try {
+//     const response = await fetch(url, { method: "HEAD" });
+//     return response.ok;
+//   } catch (error) {
+//     return false;
+//   }
+// }
+
+// function createGalleryItem(media, folderName) {
+//   const container = document.createElement("div");
+//   container.classList.add("gallery-item");
+
+//   //LAYOUT
+//   if (media.layout) {
+//     container.classList.add(media.layout);
+//   }
+
+//   // IMAGE
+//   if (media.type === "image") {
+//     const img = document.createElement("img");
+//     img.src = `./assets/${folderName}/${media.src}`;
+//     if (media.layout === "contain") {
+//       if (media.height) img.classList.add(`h-${media.height}`);
+//     }
+//     container.appendChild(img);
+//   }
+
+//   // IMAGE GROUP
+//   if (media.type === "image-group") {
+//     container.classList.add("side-by-side");
+
+//     media.images.forEach((fileName) => {
+//       const isVideo = fileName.split(".").pop().toLowerCase() === "mp4";
+
+//       if (isVideo) {
+//         const video = document.createElement("video");
+//         video.src = `./assets/${folderName}/${fileName}`;
+//         video.muted = media.muted ?? true;
+//         video.controls = media.controls ?? false;
+//         video.autoplay = media.autoplay ?? false;
+//         video.playsInline = true;
+//         video.loop = video.autoplay && video.muted;
+//         video.classList.add(`h-${media.height}`);
+
+//         container.appendChild(video);
+//       } else {
+//         const img = document.createElement("img");
+//         img.src = `./assets/${folderName}/${fileName}`;
+//         img.classList.add(`h-${media.height}`);
+//         container.appendChild(img);
+//       }
+//     });
+//   }
+
+//   // VIDEO
+//   if (media.type === "video") {
+//     const video = document.createElement("video");
+//     video.src = `./assets/${folderName}/${media.src}`;
+//     video.muted = media.muted ?? true;
+//     video.controls = media.controls ?? false;
+//     video.autoplay = media.autoplay ?? false;
+//     video.playsInline = true;
+//     video.style.cursor = "pointer";
+
+//     // Se autoplay e muted sono true, abilita il loop
+//     if (video.autoplay && video.muted) {
+//       video.loop = true;
+//       video.classList.add("autoplay");
+//     }
+//     // poster
+//     if (media.poster) {
+//       video.poster = `./assets/${folderName}/${media.poster}`;
+//     }
+
+//     if (media.layout === "contain") {
+//       if (media.height) video.classList.add(`h-${media.height}`);
+//     }
+
+//     let isPlaying = false;
+//     if (!video.autoplay) {
+//       const pIns_shadow = document.createElement("p");
+//       const pIns = document.createElement("p");
+//       // instructions
+//       pIns_shadow.innerHTML = "[ Click to play the video ]";
+//       pIns.innerHTML = "[ Click to play the video ]";
+//       pIns_shadow.classList.add("pVideoInstructions");
+//       pIns_shadow.classList.add("shadow");
+//       pIns.classList.add("pVideoInstructions");
+//       container.appendChild(pIns_shadow);
+//       container.appendChild(pIns);
+
+//       video.addEventListener("loadeddata", () => {
+//         video.currentTime = 1;
+//         video.pause();
+//         video.classList.add("controls");
+//       });
+
+//       video.addEventListener("click", () => {
+//         if (isPlaying) {
+//           video.pause();
+//           isPlaying = false;
+//         } else {
+//           video.play().then(() => {
+//             pIns.remove();
+//             pIns_shadow.remove();
+//             isPlaying = true;
+//             video.controls = true;
+
+//             // Riattiva audio solo se non è in autoplay
+//             if (!video.autoplay) {
+//               video.muted = false;
+//             }
+//           });
+//         }
+//       });
+//     }
+//     container.appendChild(video);
+//   }
+
+//   return container;
+// }
 
 function loadGalleryFromMedia(project) {
   const folderName = project.Folder;

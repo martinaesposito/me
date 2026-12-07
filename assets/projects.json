@@ -5,7 +5,8 @@
     "Anno": "2024",
     "Nome": "Interdependence",
     "Descrizione": "An initiative organised by the Polimi Design System for Fuorisalone 2024 to reflect on the role of relationships and connections in contemporary society through a selection of design student projects.<br><br>The event took place in three locations in the city of Milan: Fabbrica del Vapore, Campus Bovisa Durando and Salone Satellite. The main venue was Fabbrica del Vapore, where more than 50 international schools presented their projects. At the same location, a series of talks and presentations took place throughout the week, which ended with a performance by Campo Teatrale.<br><br>I was responsible for the art direction of the entire exhibition: I designed the initiative's visual identity and coordinated its application across various artifacts, from project panels to the website and social media.",
-    "Fields": "Art direction",
+    "Type": "Exhibition",
+    "Role": "Art direction, Curation",
     "Team": "Carlo Morgan Capobianco <br>Petra Bachiorrini <br>Zihan Li <br>Anita Ruggiu <br>Andrea Borsato <br>Sarah Cosentino <br>Debora Baratta <br>Matteo Zoppellaro <br>Andrea Brolatti <br>Diego Reggiani <br>Riccardo Zerbi",
     "Context": "Politecnico di Milano x Milano Design Week 2024",
     "Media": [
@@ -30,7 +31,10 @@
       },
       {
         "type": "image-group",
-        "images": ["3a.webp", "3b.webp"],
+        "images": [
+          "3a.webp",
+          "3b.webp"
+        ],
         "layout": "side-by-side",
         "height": 50
       },
@@ -82,8 +86,9 @@
     "Cover": "full",
     "Anno": "2024",
     "Nome": "Handling parakeets",
-    "Descrizione": "An interactive experience narrating the relationship between humans and parakeets in the online market through the symbolic element of the hand.<br><br>The focus is on monk and ring-necked parakeets, non-migratory species native to South America, imported into Italy for their exotic charm. Some escaped captivity, forming urban colonies, while human demand continues to drive their online trade. To investigate this phenomenon, 885 listings from 15 online platforms—including Facebook, Telegram, and Subito.it—were analyzed between November 1st and 5th, 2024. Among them, 114 listings featured photographs where humans were visible through the presence of a hand. These listings were grouped into seven collections based on how the hand interacts with the parakeet.<br>By comparing the images with their descriptions, the study explores the significance of these interactions, revealing how the birds are perceived and treated. In the interactive experience, users can explore these collections and engage directly with the data through the movement of their own hand, which becomes both a metaphor for the human–parakeet relationship and a tool to engage firsthand with the role of humansin this phenomenon.<br><br>The experience consists of a web application built using Three.js and Mediapipe Hand Landmark detection algorithm, a machine-learning solution developed by Google for hand recognition.<br><br>The project was showcased at the MEET Digital Culture Center in Milan as part of a two-week exhibition entitled <a href='https://liked-trapped-shared.densitydesign.org/en' >Liked Trapped Shared.</a>",
-    "Fields": "Data visualization, Creative coding",
+    "Descrizione": "An interactive experience narrating the relationship between humans and parakeets in the online market through the symbolic element of the hand.<br><br>The focus is on monk and ring-necked parakeets, non-migratory species native to South America, imported into Italy for their exotic charm. Some escaped captivity, forming urban colonies, while human demand continues to drive their online trade. To investigate this phenomenon, 885 listings from 15 online platforms—including Facebook, Telegram, and Subito.it—were analyzed between November 1st and 5th, 2024. Among them, 114 listings featured photographs where humans were visible through the presence of a hand. These listings were grouped into seven collections based on how the hand interacts with the parakeet.<br>By comparing the images with their descriptions, the study explores the significance of these interactions, revealing how the birds are perceived and treated. In the interactive experience, users can explore these collections and engage directly with the data through the movement of their own hand, which becomes both a metaphor for the human–parakeet relationship and a tool to engage firsthand with the role of humans in this phenomenon.<br><br>The experience consists of a web application built using Three.js and Mediapipe Hand Landmark detection algorithm, a machine-learning solution developed by Google for hand recognition.<br><br>The project was showcased at the MEET Digital Culture Center in Milan as part of a two-week exhibition entitled <a href='https://liked-trapped-shared.densitydesign.org/en' >Liked Trapped Shared.</a>",
+    "Type": "Interactive installation",
+    "Role": "Data visualization, Creative coding",
     "Team": "Giulia Grassi<br>Ming Hu<br>Nausicaa Naibo<br>Fabio Pennone<br>Anita Ruggiu",
     "Context": "Final Synthesis Studio, Master in Communication Design, Politecnico di Milano",
     "Media": [
@@ -94,7 +99,10 @@
       },
       {
         "type": "image-group",
-        "images": ["1a.webp", "1b.webp"],
+        "images": [
+          "1a.webp",
+          "1b.webp"
+        ],
         "layout": "side-by-side",
         "height": 50
       },
@@ -135,8 +143,9 @@
     "Cover": "contain",
     "Anno": "2024",
     "Nome": "INATTO",
-    "Descrizione": "An independent magazine written by creatives for creatives with the aim of opening a discussion on the needs of those who belong to the field.</br><br>Rights, after all, are not only those recognized by law. Often we behave as if we had permission to act in a certain way, even if formally that right does not exist. The collaboration between multiple individuals, even when involuntary, can legitimize such behaviors, even when authorities do not recognize them. Lying, destroying, failing, forgetting, copying. Are these wrong behaviors, or is it our perception that is wrong?</br></br>The magazine is law while each issue is a new right, legitimized through the words of the people who contributed to the creation magazine itself. The magazine aims to be a place for dialogue between different points of view, with the purpose of questioning those taboos that prevent the creative system from evolving. Each issue features a gallery of artworks donated by several artists that decide to contibute to the issue of the magazine.</br></br>Visit the <a href='https://inattomag.it/index.html'>website</a> with the open-source artworks to discover those of the first issue, 'The right to Copy'.",
-    "Fields": "Editorial design",
+    "Descrizione": "An independent magazine written by creatives for creatives with the aim of opening a discussion on the needs of those who belong to the field.</br><br>Rights, after all, are not only those recognized by law. Often we behave as if we had permission to act in a certain way, even if formally that right does not exist. The collaboration between multiple individuals, even when involuntary, can legitimize such behaviors, even when authorities do not recognize them. Lying, destroying, failing, forgetting, copying. Are these wrong behaviors, or is it our perception that is wrong?</br></br>The magazine is law while each issue is a new right, legitimized through the words of the people who contributed to the creation of the magazine itself. The magazine aims to be a place for dialogue between different points of view, with the purpose of questioning those taboos that prevent the creative system from evolving. Each issue features a gallery of artworks donated by several artists that decide to contribute to the issue of the magazine.</br></br>Visit the <a href='https://inattomag.it/index.html'>website</a> with the open-source artworks to discover those of the first issue, 'The right to Copy'.",
+    "Type": "Magazine",
+    "Role": "Curation, Editorial design",
     "Team": "Miguel Amaya<br>Ginevra Bernasconi<br>Giulia Bonalumi<br>Federico Gajo<br>Camilla Tosi",
     "Context": "Complex Artifacts Studio, Bachelor in Communication Design, Politecnico di Milano",
     "Media": [
@@ -175,7 +184,10 @@
       },
       {
         "type": "image-group",
-        "images": ["6a.mp4", "6b.mp4"],
+        "images": [
+          "6a.mp4",
+          "6b.mp4"
+        ],
         "layout": "side-by-side",
         "height": 50,
         "autoplay": true,
@@ -221,83 +233,75 @@
     ]
   },
   {
-    "Folder": "waggle",
+    "Folder": "ocean",
     "Cover": "full",
-    "Anno": "2024",
-    "Nome": "Waggle",
-    "Descrizione": "An app to ‘collect’ the dogs that you meet during your daily walk in the Dog Area in Parco Sempione, encouraging socialisation and education between dog-owners.<br><br>The app allows you to create a card of your four-legged friend and share it with others.</br>‘Waggle’ is not only the name of the app, but also the core interaction: users are invited to wave their phones toward each other—just like dogs wag their tails when they’re happy to meet. The app thus connects human and dog behavior through a playful gesture that encourages connection and community. It links humans to dogs interaction as people are invited to wave their phone to the other person as if they were shaking their tail happy to meet them.</br>The entire visual identity is based on a consistent pixel grid, used throughout the interface, including a pixelated reinterpretation of Parco Sempione’s Dog Area, grounding the experience in its real-world, local context.</br></br>Visit the <a href='https://github.com/martinaesposito/03-WAGGLE'>github repository</a> for the source code or test the experience on the <a href='https://waggle.onrender.com'>demo website</a>!",
-    "Fields": "Creative coding",
-    "Team": "Andrea Brolatti<br>Marco Convento<br>Anita Ruggiu",
-    "Context": "Interaction Studio C2, Master in Communication Design, Politecnico di Milano",
+    "Anno": "2025",
+    "Nome": "Sea Beyond",
+    "Descrizione": "The SEA BEYOND Ocean Literacy Centre, opened in 2025 on the island of San Servolo in Venice, is the first space in Italy entirely dedicated to ocean education. It was developed for the Intergovernmental Oceanographic Commission of UNESCO with the support of Prada Group, in a space designed by CRA – Carlo Ratti Associati.<br><br>At the heart of the centre are two large data visualizations projected onto thin layers of water covering two sculptural tables. The first, shaped like the Spilhaus projection, a world map centred on the ocean, shows currents, temperature, salinity, sea levels, shipping routes and animal migrations. The second, shaped like the Venice Lagoon, follows the seasonal changes of its ecosystem.<br><br>The data comes from the research of UNESCO marine biologists, CMCC, CNR and Copernicus. The challenge was to make complex scientific knowledge understandable and engaging without simplifying or distorting it, in constant dialogue with the researchers.<br><br>I worked on the data curation, writing the narrative texts, and on the motion design of several videos, in particular those for the Spilhaus table.<br><br>We later presented the project in two lectures: at the <a href='https://www.linkedin.com/feed/update/urn:li:activity:7355949196857769984/' target='_blank'>EU4Ocean Summer School</a> on Ocean Literacy at San Servolo, and in a lecture and workshop for the Master in Art Management at <a href='https://www.linkedin.com/feed/update/urn:li:activity:7371589746445160448/' target='_blank'>Luiss Business School</a> in Rome.",
+    "Type": "Interactive installation",
+    "Role": "Data curation, Motion design",
+    "Team": "Laura Dellamotta <br>Giovanna Gardi <br>Alessandro Masserdotti <br>Fabrizio Pignoloni <br>Martina Merigo <br>Nicola Ariutti <br>Davide Bruno <br>Nicola Buccioli <br>Francesco Garavaglia <br>Antonello Gerbi <br>Andrea Ascani <br>Camilla Guerci",
+    "Context": "<a href='https://www.dotdotdot.it' target='_blank'>Dotdotdot</a>",
     "Media": [
       {
-        "type": "image",
-        "src": "0.webp",
-        "layout": "full"
+        "type": "video",
+        "src": "0.mp4",
+        "layout": "full",
+        "height": 50,
+        "autoplay": true,
+        "muted": true,
+        "controls": false
       },
-
       {
         "type": "image-group",
-        "images": ["1a.webp", "1b.webp"],
-        "layout": "side-by-side-contain",
+        "images": [
+          "1a.jpg",
+          "1b.jpg"
+        ],
+        "layout": "side-by-side",
         "height": 100
       },
       {
         "type": "image",
-        "src": "2.webp",
+        "src": "2.avif",
         "layout": "full",
         "height": 100
       },
       {
-        "type": "image",
-        "src": "3.webp",
-        "layout": "contain"
-      },
-      {
         "type": "image-group",
-        "images": ["4a.webp", "4b.webp"],
+        "images": [
+          "3a.mp4",
+          "3b.jpg"
+        ],
         "layout": "side-by-side",
-        "height": 50
-      },
-      {
-        "type": "video",
-        "src": "5.mp4",
-        "layout": "contain",
         "height": 50,
-        "autoplay": true,
-        "muted": true,
-        "controls": false
-      },
-      {
-        "type": "image-group",
-        "images": ["6a.mp4", "6b.mp4"],
-        "layout": "side-by-side-contain",
-        "height": 50,
-        "autoplay": true,
-        "muted": true,
-        "controls": false
-      },
-      {
-        "type": "video",
-        "src": "7.mp4",
-        "layout": "contain",
-        "height": 50,
-        "autoplay": true,
-        "muted": true,
-        "controls": false
-      },
-      {
-        "type": "image-group",
-        "images": ["8a.mp4", "8b.mp4"],
-        "layout": "side-by-side",
         "autoplay": true,
         "muted": true,
         "controls": false
       },
       {
         "type": "image",
-        "src": "9.webp",
-        "layout": "contain"
+        "src": "4.avif",
+        "layout": "full",
+        "height": 100
+      },
+      {
+        "type": "image-group",
+        "images": [
+          "5a.mp4",
+          "5b.mp4"
+        ],
+        "layout": "side-by-side",
+        "height": 50,
+        "autoplay": true,
+        "muted": true,
+        "controls": false
+      },
+      {
+        "type": "image",
+        "src": "6.avif",
+        "layout": "full",
+        "height": 100
       }
     ]
   },
@@ -307,7 +311,8 @@
     "Anno": "2025",
     "Nome": "Raycast Playground",
     "Descrizione": "A playground to explore the effects of light raycasting across lines, shapes and letterforms.</br></br>The aim was to make visible the interconnected relationship between creative coding and mathematics by playing with one of the most fascinating physical phenomena: light and the way it interacts with different surfaces.</br></br>The project was developed using p5.js and the Google Mediapipe Hand Landmark library, enabling the user to interact with the website using their own hands. Visit the <a href='https://martinaesposito.github.io/RAYCAST-playground/'>platform</a> to play around, or check out the <a href='https://github.com/martinaesposito/RAYCAST-playground'>github page</a> to learn more about the code.",
-    "Fields": "Creative coding",
+    "Type": "Web tool",
+    "Role": "Creative coding",
     "Team": "",
     "Context": "Shapes and algorithms, Master in Communication Design, Politecnico di Milano",
     "Media": [
@@ -322,7 +327,10 @@
       },
       {
         "type": "image-group",
-        "images": ["1a.mp4", "1b.mp4"],
+        "images": [
+          "1a.mp4",
+          "1b.mp4"
+        ],
         "layout": "side-by-side",
         "autoplay": true,
         "muted": true,
@@ -338,7 +346,10 @@
       },
       {
         "type": "image-group",
-        "images": ["3a.mp4", "3b.mp4"],
+        "images": [
+          "3a.mp4",
+          "3b.mp4"
+        ],
         "layout": "side-by-side",
         "autoplay": true,
         "muted": true,
@@ -354,7 +365,10 @@
       },
       {
         "type": "image-group",
-        "images": ["5a.mp4", "5b.mp4"],
+        "images": [
+          "5a.mp4",
+          "5b.mp4"
+        ],
         "layout": "side-by-side",
         "autoplay": true,
         "muted": true,
@@ -375,8 +389,9 @@
     "Cover": "contain",
     "Anno": "2023",
     "Nome": "Illumia",
-    "Descrizione": "A speculative design project to look at the problem of climate change from a non-human perspective: that of the Sun.<br><br>This star has existed for 4.5 billion years, witnessing seven mass extinctions and enduring conditions beyond human comprehension. From its  point of view, the shift we are currently going through is an insignificant variation in Earth’s ongoing and ever-changing climate history.<br>The fiction begins in 1984, when at the Atmospheric Research Institute of America ILLUMIA, a machine designed to store data on the relationship between the atmosphere and the colors of the sunsets, begins to autonomously process its information, generating 12 billion sunsets, from the birth of the Sun till his death. The research group responsible for the project imminently organized an exhibition to divulge the knowledge revealed by ILLUMIA. Posters and banners filled the streets while magazines and influential people raced to meet the miraculous machine and interview its discoverer. Inside the exhibition, visitors could learn about the machine’s history and interact with it: selecting a city and a year, ILLUMIA generates the corresponding sunset, allowing users to navigate back and forth in time and discover how the climate have changed throughout the Sun’s lifespan.</br></br>Despite its fictional nature, the project is grounded in scientific evidence: through the colors of the sunset, the Sun reveals the atmosphere's composition. Sunlight, indeed, scatters differently depending on the particles and wavelengths it encounters, which vary according to climate conditions.</br></br>The project has been exposed at the Triennale Museum of Milan in a daily exhibition entitled <a href='http://anthropogenicnarratives.labsintesi-c1.info/?fbclid=PAZXh0bgNhZW0CMTEAAaatTtaZDwC-uvu9aK2C41a6a7bBjOah1VVTgkVDIGUl1Vgsvb5HwsgSuTI_aem_PMD4LSEJ21fjPhOrTAoGhg'>Anthopogenic Narratives</a> and at Salone Satellite in the Milano Design Week of 2025.",
-    "Fields": "Speculative design",
+    "Descrizione": "A speculative design project to look at the problem of climate change from a non-human perspective: that of the Sun.<br><br>This star has existed for 4.5 billion years, witnessing seven mass extinctions and enduring conditions beyond human comprehension. From its  point of view, the shift we are currently going through is an insignificant variation in Earth’s ongoing and ever-changing climate history.<br>The fiction begins in 1984, when at the Atmospheric Research Institute of America ILLUMIA, a machine designed to store data on the relationship between the atmosphere and the colors of the sunsets, begins to autonomously process its information, generating 12 billion sunsets, from the birth of the Sun till his death. The research group responsible for the project imminently organized an exhibition to divulge the knowledge revealed by ILLUMIA. Posters and banners filled the streets while magazines and influential people raced to meet the miraculous machine and interview its discoverer. Inside the exhibition, visitors could learn about the machine’s history and interact with it: selecting a city and a year, ILLUMIA generates the corresponding sunset, allowing users to navigate back and forth in time and discover how the climate has changed throughout the Sun’s lifespan.</br></br>Despite its fictional nature, the project is grounded in scientific evidence: through the colors of the sunset, the Sun reveals the atmosphere's composition. Sunlight, indeed, scatters differently depending on the particles and wavelengths it encounters, which vary according to climate conditions.</br></br>The project has been exposed at the Triennale Museum of Milan in a daily exhibition entitled <a href='http://anthropogenicnarratives.labsintesi-c1.info/?fbclid=PAZXh0bgNhZW0CMTEAAaatTtaZDwC-uvu9aK2C41a6a7bBjOah1VVTgkVDIGUl1Vgsvb5HwsgSuTI_aem_PMD4LSEJ21fjPhOrTAoGhg'>Anthropogenic Narratives</a> and at Salone Satellite in the Milano Design Week of 2025.",
+    "Type": "Interactive installation",
+    "Role": "Branding, Creative coding, Concept development",
     "Team": "Andrea Borsato <br>Anita Ruggiu <br>Camilla Brusadin <br>Marco Ernesto Taino <br>Chiara Mazzeo",
     "Context": "Final Synthesis Studio C1, Bachelor in Communication Design, Politecnico di Milano",
     "Video": "https://youtu.be/p2jKl22FbtU",
@@ -416,7 +431,10 @@
       },
       {
         "type": "image-group",
-        "images": ["6a.webp", "6b.webp"],
+        "images": [
+          "6a.webp",
+          "6b.webp"
+        ],
         "layout": "side-by-side",
         "height": 50
       },
@@ -451,57 +469,13 @@
     ]
   },
   {
-    "Folder": "n01",
-    "Cover": "large",
-    "Anno": "2023",
-    "Nome": "N01",
-    "Descrizione": "A web experience to find your soulmate using only 1-bit messages.<br><br>The aim is to show the language behind online communication, making fun of the numerous apps that nowadays claim to find us our true love. These technologies use human language to obtain a digital connection, while N01 does the opposite: the website makes us look for each other communicating digitally but physically connecting.<br>At the heart of the experience is the search for the match assigned by the platform. To find their soulmate, users have to figure out which device is playing a sound each time they tap their screen. When the two persons finally meet they have to scan each other's devices to generate an artwork composed of the bits of communication sent during the whole experience. This piece can then be saved as a personal memory of their match or viewed alongside all the other experiences collected in the gallery.<br><br><a href='https://n01.onrender.com/'>Find your soulmate</a> or browse the <a href='https://github.com/drawwithcode/2022-group-project-group05?tab=readme-ov-file'>Github repository</a> to learn more about the code behind the experience.",
-    "Fields": "Creative coding",
-    "Team": "Elisa De Benedettis <br>Davide Agostinelli <br>Giulia Gnessi",
-    "Context": "Creative Coding, Bachelor in Communication Design, Politecnico di Milano",
-    "Media": [
-      {
-        "type": "image",
-        "src": "0.webp",
-        "layout": "full"
-      },
-      {
-        "type": "image-group",
-        "images": ["1a.mp4", "1b.webp"],
-        "layout": "side-by-side",
-        "height": 50,
-        "autoplay": true,
-        "muted": true,
-        "controls": false
-      },
-      {
-        "type": "image",
-        "src": "2.webp",
-        "layout": "full"
-      },
-      {
-        "type": "image",
-        "src": "3.webp",
-        "layout": "full"
-      },
-      {
-        "type": "image-group",
-        "images": ["4a.webp", "4b.mp4"],
-        "layout": "side-by-side",
-        "height": 50,
-        "autoplay": true,
-        "muted": true,
-        "controls": false
-      }
-    ]
-  },
-  {
     "Folder": "bookofself",
     "Cover": "contain",
     "Anno": "2024",
     "Nome": "Self representation",
     "Descrizione": "A series of analog photographic prints exploring the theme of self-representation.<br><br>Through the lens of the camera, the image of the person detaches from its identity and becomes a shape against a background, a part of a new bidimensional reality. The project began as an attempt to recreate landscapes through close-up shots of body parts, but gradually evolved into a broader investigation of how the body, once framed, can generate something entirely other than itself. The work proceeded by trial and error, exploring the possibilities offered by analog photography and darkroom processes, such as multiple exposures and masking areas of the image during development.</br></br>By playing both in the studio and in the dark room, frames of different body parts were used to reinterpret iconic pictures of artists such as Bill Brandt and Robert Mapplethorpe. The final prints were bound into a book, while all the attempts, sketches, and technical experiments were gathered into a separate notebook, documenting the process as a key part of the work itself.",
-    "Fields": "Photography",
+    "Type": "Photobook",
+    "Role": "Photography, Printing, Bookbinding",
     "Team": "",
     "Context": "Personal project",
     "Media": [
@@ -525,7 +499,6 @@
         "src": "3.webp",
         "layout": "full"
       },
-
       {
         "type": "image",
         "src": "4.webp",
@@ -555,12 +528,190 @@
     ]
   },
   {
-    "Folder": "estate",
+    "Folder": "about",
+    "Cover": "contain",
+    "Anno": "2025–2026",
+    "Nome": "About:",
+    "Descrizione": "About: is the online and print architecture magazine directed by Alessandro Valenti and published by Hearst, for which Dotdotdot acts as Data Curator. In its pages, data is used not only to support the articles but also to offer alternative readings of the projects they present.<br><br>Architecture is never an isolated phenomenon: it is part of a much wider world, made of ecosystems, animal and plant species and the people who live in it. The data visualizations, one or two pages for each project, place the buildings featured in the magazine within this broader context, looking at data that architecture rarely considers but should. Beyond traditional economic or functional parameters, they introduce new metrics focused on the well-being of the environment, other species and human beings.<br><br>For the first three issues, <i>Collective</i>, <i>Sportscapes</i> and <i>Reuse</i>, I defined the data to visualize for each project and contributed to the design of the visual models, looking for the clearest and most effective way to represent each dataset in relation to the message of the article.<br><br>Discover the magazine on its <a href='https://aboutplatform.com/it/' target='_blank'>website</a>.",
+   "Type": "Data visualization",
+    "Role": "Data visualization, Curation",
+    "Team": "Laura Dellamotta <br>Giovanna Gardi <br>Alessandro Masserdotti <br>Fabrizio Pignoloni <br>Mirko Balducci <br>Federica Mandelli <br>Simone Restifo Pilato <br>Davide Bruno <br>Pietro Forino <br>Eleonora Pizzini <br> Ángeles Briones",
+"Context": "<a href='https://www.dotdotdot.it' target='_blank'>Dotdotdot</a>",
+    "Media": [
+      {
+        "type": "image",
+        "src": "0.avif",
+        "layout": "contain"
+      },
+      {
+        "type": "image-group",
+        "images": [
+          "1a.avif",
+          "1b.avif"
+        ],
+        "layout": "side-by-side",
+        "height": 50
+      },
+      {
+        "type": "image",
+        "src": "2.avif",
+        "layout": "contain"
+      },
+      {
+        "type": "image",
+        "src": "3.avif",
+        "layout": "full"
+      },
+      {
+        "type": "image-group",
+        "images": [
+          "5a.png",
+          "5b.mp4"
+        ],
+        "layout": "side-by-side",
+        "height": 50,
+        "autoplay": true,
+        "muted": true,
+        "controls": false
+      },
+      {
+        "type": "image-group",
+        "images": [
+          "8a.jpg",
+          "8b.jpg"
+        ],
+        "layout": "side-by-side",
+        "height": 50
+      },
+      {
+        "type": "image",
+        "src": "10.jpg",
+        "layout": "contain"
+      },
+      {
+        "type": "image-group",
+        "images": [
+          "6a.mp4",
+          "6b.png"
+        ],
+        "layout": "side-by-side",
+        "height": 50,
+        "autoplay": true,
+        "muted": true,
+        "controls": false
+      },
+      {
+        "type": "image-group",
+        "images": [
+          "9a.jpg",
+          "9b.jpg"
+        ],
+        "layout": "side-by-side",
+        "height": 50
+      },
+
+      {
+        "type": "image",
+        "src": "12.jpg",
+        "layout": "contain"
+      },
+      {
+        "type": "image",
+        "src": "7.jpg",
+        "layout": "contain"
+      }
+    ]
+  },
+  {
+    "Folder": "stories-make-world",
     "Cover": "full",
+    "Anno": "2026",
+    "Nome": "Stories Make Worlds",
+    "Descrizione": "An exhibition bringing together ten student projects from the last three editions of the C1 Final Synthesis Lab (Antidisciplinary Lab) at Politecnico di Milano, in dialogue with the artistic research of Alessandro Puccia.<br><br>The title comes from Donna Haraway: <i>“It matters what stories make worlds, what worlds make stories.”</i> Everything we know takes the shape of a story, made real through places, objects and characters. These stories are never neutral: they give visibility to some points of view more than others.<br><br>Each project builds its own speculative world around issues such as climate change, food overproduction and misinformation, with an interactive machine at its centre that makes problems often too big to grasp tangible. The exhibition places these worlds inside a single “universe”, where each one is connected to the others, reflecting the interdependence between the stories that shape our reality.<br><br>Within this narrative sits <i>Worlds Make Stories</i>, a monographic section by Alessandro Puccia that turns the relationship around: by photographing under a microscope water samples collected in different parts of the world, he reimagines real places as new stories.<br><br>Among the projects on display is <a href='project.html?project=illumia'>Illumia</a>, which I developed as a student in the same lab. Three years later, I curated the exhibition together with two members of that team and the lab coordinator.",
+    "Type": "Exhibition",
+    "Role": "Curation, Art direction, Creative coding",
+    "Team": "Andrea Borsato <br>Francesco E. Guida <br>Anita Ruggiu <br>Alessandro Puccia",
+    "Context": "<a href='https://festivaldellameraviglia.org/edizione-2026' target='_blank'>Festival della Meraviglia 2026</a> <br>Laveno-Mombello (VA)",
+    "Media": [
+      {
+        "type": "video",
+        "src": "0.mp4",
+        "layout": "full",
+        "height": 100,
+        "autoplay": true,
+        "muted": true,
+        "controls": false
+      },
+      {
+        "type": "image",
+        "src": "1.jpg",
+        "layout": "contain"
+      },
+      {
+        "type": "image-group",
+        "images": [
+          "2a.jpg",
+          "2b.jpg"
+        ],
+        "layout": "side-by-side",
+        "height": 50
+      },
+      {
+        "type": "video",
+        "src": "3.mp4",
+        "layout": "contain",
+        "autoplay": true,
+        "muted": true,
+        "controls": false
+      },
+      {
+        "type": "image-group",
+        "images": [
+          "4a.jpg",
+          "4b.jpg"
+        ],
+        "layout": "side-by-side",
+        "height": 50
+      },
+      {
+        "type": "image",
+        "src": "5.png",
+        "layout": "contain"
+      },
+      {
+        "type": "image",
+        "src": "6.jpg",
+        "layout": "full"
+      },
+      {
+        "type": "image-group",
+        "images": [
+          "7a.jpg",
+          "7b.jpg"
+        ],
+        "layout": "side-by-side",
+        "height": 50
+      },
+      {
+        "type": "image",
+        "src": "8.jpg",
+        "layout": "full"
+      },
+      {
+        "type": "image",
+        "src": "9.jpg",
+        "layout": "contain"
+      }
+    ]
+  },
+  {
+    "Folder": "estate",
+    "Cover": "contain",
     "Anno": "2023",
     "Nome": "Un'estate",
     "Descrizione": "A photographic book, printed in risograph and screen printing, made by a group of non-designers during a course at the CFP Bauer Foundation.<br><br>The most challenging but beautiful aspect of this work was the cooperation with people that don’t belong to the design field and were new to these kinds of projects. Working together as a group we took care of every aspect: from the making and printing of the pictures, to the cutting, folding and binding of the signatures.<br>Most of the book is printed in a risograph using black and red, except for a signature printed in four colors. For the last twelve pages, each of the participants drew an illustration related to the theme of the project and impressed it in screen-printing.</br>The book was then bound by hand using the kettle stitch technique.",
-    "Fields": "Editorial design",
+    "Type": "Book",
+    "Role": "Editorial design, Printing, Bookbinding",
     "Team": "Cesare Lorenzo <br>Laura Bagnera <br>Flavia Chornobai <br>Camilla Vaghi <br>Agnese Costanzo <br>Simone Croci <br>Giorgia Del Giudice <br>Chiara Carapellese <br>Giulia Velardo",
     "Context": "CFP Bauer",
     "Media": [
@@ -571,7 +722,10 @@
       },
       {
         "type": "image-group",
-        "images": ["1a.webp", "1b.webp"],
+        "images": [
+          "1a.webp",
+          "1b.webp"
+        ],
         "layout": "side-by-side",
         "height": 50
       },
@@ -585,7 +739,6 @@
         "src": "3.webp",
         "layout": "full"
       },
-
       {
         "type": "image",
         "src": "4.webp",
@@ -598,7 +751,10 @@
       },
       {
         "type": "image-group",
-        "images": ["6a.webp", "6b.webp"],
+        "images": [
+          "6a.webp",
+          "6b.webp"
+        ],
         "layout": "side-by-side",
         "height": 50
       },
@@ -608,10 +764,12 @@
         "layout": "contain",
         "height": 50
       },
-
       {
         "type": "image-group",
-        "images": ["8a.webp", "8b.webp"],
+        "images": [
+          "8a.webp",
+          "8b.webp"
+        ],
         "layout": "side-by-side",
         "height": 50
       },
@@ -619,186 +777,6 @@
         "type": "image",
         "src": "9.webp",
         "layout": "full"
-      }
-    ]
-  },
-  {
-    "Folder": "drawing-arena",
-    "Cover": "contain",
-    "Anno": "2023",
-    "Nome": "Drawing arena",
-    "Descrizione": "A drawing platform designed for kids to make them interact with digital devices in unusual ways.<br><br>By rotating the phone the player draws a line that changes tint each time it hits one of the colored dots spread all over the arena.</br>The platform was developed both for desktop and mobile using P5js, a javascript and processing library designed to make generative art and creative coding sketches.</br></br><a href='https://martinaesposito.github.io/DRAWING-ARENA/'>Play the game</a> or visit the <a href='https://github.com/martinaesposito/DRAWING-ARENA'>github repository</a> for the source code.",
-    "Fields": "Creative coding",
-    "Team": "",
-    "Context": "Creative Coding, Bachelor in Communication Design, Politecnico di Milano",
-    "Media": [
-      {
-        "type": "image",
-        "src": "0.webp",
-        "layout": "full"
-      },
-      {
-        "type": "video",
-        "src": "1.mp4",
-        "layout": "full",
-        "autoplay": true,
-        "muted": true,
-        "controls": false
-      },
-      {
-        "type": "image",
-        "src": "2.webp",
-        "layout": "full"
-      }
-    ]
-  },
-  {
-    "Folder": "craftwork",
-    "Cover": "contain",
-    "Anno": "2024",
-    "Nome": "Craftwork",
-    "Descrizione": "Web design and visual effect for the website of a research project by the Department of Social and Political Sciences of the University of Milan.</br>The project is a multi-methodological investigation into the relationship between identity and “new forms of work” in the digital era, exploring how technological transformation is reshaping professional life across various sectors and geographic contexts within the EU. Visit the <a href='https://craftwork.unimi.it/'>website</a> to learn more about the research.</br></br>In addition to designing and developing the website, I created a custom image-processing tool that simulates a Risograph printing effect, bringing a distinctive editorial quality to the project’s visual identity. The <a href='https://github.com/martinaesposito/TOOL-RISO'>tool</a> was developed using the P5.riso library and is freely accessible for everyone to use.",
-    "Fields": "Creative coding",
-    "Team": "Andrea Benedetti",
-    "Context": "Density Design Lab",
-    "Media": [
-      {
-        "type": "image-group",
-        "images": ["0a.webp", "0b.mp4"],
-        "layout": "side-by-side",
-        "height": 50,
-        "autoplay": true,
-        "muted": true,
-        "controls": false
-      },
-      {
-        "type": "image",
-        "src": "1.webp",
-        "layout": "full"
-      },
-      {
-        "type": "image",
-        "src": "2.webp",
-        "layout": "contain",
-        "height": 50
-      },
-      {
-        "type": "image",
-        "src": "3.webp",
-        "layout": "full"
-      }
-    ]
-  },
-  {
-    "Folder": "valli-unite",
-    "Cover": "full",
-    "Anno": "2022",
-    "Nome": "Valli Unite",
-    "Descrizione": "A branding project developed for an agricultural cooperative in Piemonte.<br><br>The enterprise has existed for more than forty years and it’s very proud of its traditional and natural methods of production. The visual identity was developed from a brand strategy expressed by three values: “terra terra”, “spalla spalla” and “pelle dura”. The main elements are linocut illustrations and ripped analogical pictures. Both these techniques have indeed the roughness and the simplicity characteristic of the cooperative's spirit. The texture typical of linocut prints is also applied to the logo and the typographic elements of the identity, for which a custom typeface was designed. Packagings and etiquettes, categorized by method of production, were made using the series of natural papers Crush Favini, produced by recycling agricultural waste. ",
-    "Fields": "Branding",
-    "Team": "Chiara Mazzeo <br>Cecilia Pizzagalli <br>Andrea Borsato <br>Anita Ruggiu",
-    "Context": "Design Studio, Bachelor in Communication Design, Politecnico di Milano",
-    "Video": "https://youtu.be/-qArg6bRqs0",
-    "Media": [
-      {
-        "type": "image",
-        "src": "0.webp",
-        "layout": "full"
-      },
-      {
-        "type": "image",
-        "src": "1.webp",
-        "layout": "full"
-      },
-      {
-        "type": "video",
-        "src": "2.mp4",
-        "layout": "full",
-        "autoplay": false,
-        "muted": false,
-        "controls": false
-      },
-      {
-        "type": "image",
-        "src": "3.webp",
-        "layout": "full"
-      },
-      {
-        "type": "image",
-        "src": "4.webp",
-        "layout": "contain",
-        "height": 50
-      },
-      {
-        "type": "image",
-        "src": "5.webp",
-        "layout": "full"
-      },
-      {
-        "type": "image-group",
-        "images": ["6a.webp", "6b.webp"],
-        "layout": "side-by-side",
-        "height": 50
-      }
-    ]
-  },
-  {
-    "Folder": "calendario",
-    "Cover": "large",
-    "Anno": "2022",
-    "Nome": "Calendario 2022",
-    "Descrizione": "A series of twelve digital illustrations representing a table at breakfast time, created for the 2022 calendar.<br><br>Each month is depicted as a still life of a breakfast setting, capturing the essence of that particular time of year by combining seasonal foods with varying lights and color shades. While the act of having breakfast may not inherently possess artistic qualities, it can become a moment of care and beauty to start the day in a different mood. By pairing dissonant colors with intimate yet natural compositions, I aimed to create atmospheres charged with a subtle, almost surreal tension, inviting viewers to rediscover the simple beauty of the everyday.</br></br>For this project, I was <a href='https://brillomagazine.it/la-bellezza-del-quotidiano-nelle-illustrazioni-di-martina-esposito/?lang=it'>interviewed</a> by an Italian magazine of illustration called Brillo.",
-    "Fields": "Illustration",
-    "Team": "",
-    "Context": "Personal project",
-    "Media": [
-      {
-        "type": "image",
-        "src": "0.webp",
-        "layout": "full"
-      },
-      {
-        "type": "image",
-        "src": "1.webp",
-        "layout": "contain",
-        "height": 50
-      },
-      {
-        "type": "image",
-        "src": "2.webp",
-        "layout": "contain",
-        "height": 50
-      },
-      {
-        "type": "image",
-        "src": "3.webp",
-        "layout": "contain",
-        "height": 50
-      },
-      {
-        "type": "image",
-        "src": "4.webp",
-        "layout": "contain",
-        "height": 50
-      },
-      {
-        "type": "image",
-        "src": "5.webp",
-        "layout": "contain",
-        "height": 50
-      },
-      {
-        "type": "image",
-        "src": "6.webp",
-        "layout": "contain",
-        "height": 50
-      },
-
-      {
-        "type": "image",
-        "src": "7.webp",
-        "layout": "contain",
-        "height": 50
       }
     ]
   }
