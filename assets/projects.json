@@ -569,19 +569,19 @@
       },
       {
         "type": "image",
-        "src": "5.png",
+        "src": "5.avif",
         "layout": "contain"
       },
       {
         "type": "slideshow",
         "images": [
           [
-            "6a.jpg",
+            "6a.avif",
             "6c.jpg",
             "6e.jpg"
           ],
           [
-            "6b.jpg",
+            "6b.avif",
             "6d.jpg",
             "6f.jpg"
           ]
@@ -592,7 +592,7 @@
       },
       {
         "type": "image",
-        "src": "8.png",
+        "src": "8.avif",
         "layout": "contain"
       },
       {
@@ -609,7 +609,7 @@
       },
       {
         "type": "image",
-        "src": "11.jpg",
+        "src": "11.avif",
         "layout": "contain"
       }
     ]
