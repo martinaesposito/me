@@ -256,36 +256,39 @@
         "muted": true,
         "controls": false
       },
-      {
-        "type": "image-group",
-        "images": [
-          "1a.jpg",
-          "1b.jpg"
-        ],
-        "layout": "side-by-side",
-        "height": 100
-      },
-      {
-        "type": "image",
-        "src": "2.avif",
-        "layout": "full",
-        "height": 100
-      },
-      {
+
+         {
         "type": "image-group",
         "images": [
           "3a.mp4",
           "3b.jpg"
         ],
         "layout": "side-by-side",
+        "height": 100,
+          "autoplay": true,
+        "muted": true,
+        "controls": false
+      },
+
+      {
+        "type": "image",
+        "src": "4.avif",
+        "layout": "full",
+        "height": 100
+      },
+{
+        "type": "slideshow",
+             "images": ["2a.mp4", "2b.mp4"],
+        "layout": "contain",
         "height": 50,
-        "autoplay": true,
+        "interval": "end",
+           "autoplay": true,
         "muted": true,
         "controls": false
       },
       {
         "type": "image",
-        "src": "4.avif",
+        "src": "2.avif",
         "layout": "full",
         "height": 100
       },
@@ -303,7 +306,7 @@
       },
       {
         "type": "image",
-        "src": "6.avif",
+        "src": "8.avif",
         "layout": "full",
         "height": 100
       }

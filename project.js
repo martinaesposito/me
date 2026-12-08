@@ -139,31 +139,55 @@ function createGalleryItem(media, folderName) {
 
     // SLIDESHOW
   if (media.type === "slideshow") {
+    const untilEnd = media.interval === "end";
     const lists = Array.isArray(media.images[0]) ? media.images : [media.images];
-    if (lists.length > 1) container.classList.add("side-by-side"); // se ci sono due array fai due cosi che scorrono l'uno accanto all'altro
+    if (lists.length > 1) container.classList.add("side-by-side");
 
     const slots = lists.map((files) => {
       const frames = files.map((file) => {
-        const img = createMedia(folderName, file);
-        img.loading = "eager"; // carica subito tutte le immagini, così il cambio è immediato
-        if (media.height) img.classList.add(`h-${media.height}`);
-        container.appendChild(img);
-        return img;
+        const el = createMedia(folderName, file, media); // passa autoplay/muted dal JSON
+        if (el.tagName === "VIDEO") {
+          el.classList.add("autoplay"); // stessa dimensione dei video in loop
+          el.preload = "auto"; // carica subito tutti i video, così il cambio è immediato
+          if (untilEnd) el.loop = false; // deve finire per passare al successivo
+                    if (files.indexOf(file) > 0) el.removeAttribute("poster"); // il poster (fotogramma al secondo 1) farebbe un flashs
+        } else {
+          el.loading = "eager"; // carica subito tutte le immagini
+        }
+        if (media.height) el.classList.add(`h-${media.height}`);
+        container.appendChild(el);
+        return el;
       });
       return { frames, current: 0 };
     });
 
+    // mostra solo l'elemento corrente; se è un video lo fa partire, gli altri video li mette in pausa
     const show = (slot) =>
-      slot.frames.forEach((img, i) => (img.style.display = i === slot.current ? "" : "none"));
-    slots.forEach(show);
+      slot.frames.forEach((el, i) => {
+        const visible = i === slot.current;
+        el.style.display = visible ? "" : "none";
+           if (el.tagName !== "VIDEO") return;
+        if (visible) return el.play().catch(() => {});
+        el.pause();
+        if (untilEnd) el.currentTime = 0; // si riavvolge mentre è nascosto, così ricompare già all'inizio
+      });
 
     let turn = 0; // quale riquadro cambia adesso
-    setInterval(() => {
+    const next = () => {
       const slot = slots[turn];
       slot.current = (slot.current + 1) % slot.frames.length;
       show(slot);
       turn = (turn + 1) % slots.length;
-    }, media.interval || 1000);
+      wait(slot.frames[slot.current]);
+    };
+    // aspetta la fine del video oppure "interval" millisecondi, poi passa al successivo
+    const wait = (el) => {
+      if (untilEnd && el.tagName === "VIDEO") el.addEventListener("ended", next, { once: true });
+      else setTimeout(next, untilEnd ? 1000 : media.interval || 1000);
+    };
+
+    slots.forEach(show);
+    wait(slots[0].frames[0]);
 
     return container;
   }
